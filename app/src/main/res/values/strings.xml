@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matrix</string>
+    <string name="accessibility_description">Matrix Agent – AI that can see and control your screen to complete tasks for you.</string>
+</resources>
